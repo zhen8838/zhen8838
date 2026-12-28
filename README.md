@@ -9,6 +9,7 @@ I mostly make tensors go faster.
 
 #### 🚀 Recently working on
 
+- **[TileFoundry](https://github.com/tile-ai/TileFoundry)** — An AI Compiler for Agents
 - **[TileOPs](https://github.com/tile-ai/TileOPs)** — high-performance LLM operator library on TileLang
 - **[TileRT](https://github.com/tile-ai/tilert)** — tile-based runtime for ultra-low-latency LLM inference
 - **[nncase](https://github.com/kendryte/nncase)** — end-to-end compiler for efficient LLM deployment ([paper](https://arxiv.org/abs/2512.21571))
